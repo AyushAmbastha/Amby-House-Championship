@@ -1,0 +1,32 @@
+{
+  "blurb": "Edit each guest’s name and secret mission here. Hand out slips in person. The setup screen only assigns teams.",
+  "teams": [
+    { "id": "red", "name": "Red", "color": "#e10600" },
+    { "id": "yellow", "name": "Yellow", "color": "#ffd000" },
+    { "id": "orange", "name": "Orange", "color": "#ff7a00" }
+  ],
+  "people": [
+    { "id": "alex", "name": "Alex", "mission": "Get four different people to high-five you, in a row." },
+    { "id": "blake", "name": "Blake", "mission": "Use “it’s giving…” in a sentence three times." },
+    { "id": "casey", "name": "Casey", "mission": "Get someone to show you a photo of their parents." },
+    { "id": "dana", "name": "Dana", "mission": "Take pictures of 5 people in the house without them noticing." },
+    { "id": "ellis", "name": "Ellis", "mission": "After a wrong answer, act way too upset (be extra dramatic!) for at least 15 seconds." },
+    { "id": "finley", "name": "Finley", "mission": "Out loud, compliment someone's outfit — twice!" },
+    { "id": "gray", "name": "Gray", "mission": "Use “legendary” or “iconic” three times in one sentence." },
+    { "id": "harper", "name": "Harper", "mission": "Start a short chant or clap after a correct answer and get others to join." },
+    { "id": "indigo", "name": "Indigo", "mission": "Draw a simple picture of your team and show it to everyone." },
+    { "id": "jules", "name": "Jules", "mission": "For a correct answer, give a shout out to your teammate publicly." },
+    { "id": "kai", "name": "Kai", "mission": "Bring someone a napkin or paper towel they didn’t ask for." },
+    { "id": "logan", "name": "Logan", "mission": "Make 3 people spell their own name out loud." },
+    { "id": "morgan", "name": "Morgan", "mission": "Ask someone for the time without using the word 'time'." },
+    { "id": "nico", "name": "Nico", "mission": "Introduce yourself three times to one person." },
+    { "id": "oakley", "name": "Oakley", "mission": "Trade a snack or drink with someone." },
+    { "id": "parker", "name": "Parker", "mission": "Do 5 pushups after a correct answer." },
+    { "id": "quinn", "name": "Quinn", "mission": "Do a tiny victory dance facing away from the TV, after a correct answer." },
+    { "id": "riley", "name": "Riley", "mission": "Say 'Hi' to everyone in the room twice." },
+    { "id": "sage", "name": "Sage", "mission": "High-five your own team only after the other team scores." },
+    { "id": "taylor", "name": "Taylor", "mission": "Tell a 20-second story about something totally random." },
+    { "id": "uma", "name": "Uma", "mission": "Play rock paper scissors with 3 people." },
+    { "id": "val", "name": "Val", "mission": "Give someone a nickname and convince others to use it." }
+  ]
+}
